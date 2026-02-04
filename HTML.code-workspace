@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../../HTML"
+		},
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../CSS"
+		},
+		{
+			"path": "../../CSS2"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "teste"
+	}
+}

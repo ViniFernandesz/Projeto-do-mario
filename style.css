@@ -1,0 +1,836 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+
+    height: 100vh;
+
+
+}
+
+.video_fundo {
+    min-height: 100%;
+    min-width: 100%;
+    z-index: -1;
+    position: fixed;
+    top: 0;
+
+}
+
+.mascara {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(109deg, rgba(22, 26, 36, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(22, 26, 36, 0.99) 85%);
+    position: fixed;
+    top: 0;
+    z-index: -1;
+}
+
+
+.caixa_mãe {
+    padding: 100px;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    z-index: 4;
+
+}
+
+.info_contato {
+    color: white;
+    width: 500px;
+    letter-spacing: 3px;
+    line-height: 25px;
+    margin-left: 3%;
+    font-size: 25px;
+
+}
+
+button {
+
+    background-color: red;
+    margin-top: 30px;
+}
+
+.img_fundo {
+
+    height: 30vh;
+    margin-left: 3%;
+    margin-bottom: 5%;
+}
+
+.bot_contato {
+
+    color: white;
+    background-color: #c51111;
+    border-radius: 3;
+    border: none;
+    width: 30vh;
+    height: 50px;
+    cursor: pointer;
+    z-index: 5;
+    text-transform: uppercase;
+    /* deixa maiuscilo */
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.bot_contato:hover {
+    background-color: rgba(0, 0, 0, 0.096);
+    font-weight: 800;
+    color: rgb(248, 33, 33);
+    transition: 0.1s;
+    z-index: 7;
+    padding: 15px;
+
+
+
+
+
+
+
+
+}
+
+.mar_lui {
+    position: absolute;
+    right: 5%;
+}
+
+.marlui_img {
+    height: 80vh;
+}
+
+.link_whats {
+    display: flex;
+    position: fixed;
+    top: 85%;
+    z-index: 6;
+    right: 5%;
+    cursor: pointer;
+    width: 100px;
+    height: 100px;
+}
+
+.link_whats:hover {
+    transform: scale(1.1);
+    transition: 0.3s color ease-in-out;
+    filter: brightness(1.2);
+}
+
+.header {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    top: -4%;
+    width: 800px;
+    height: 100px;
+    margin-left: 30px;
+    margin-top: 30px;
+    margin-right: 0px;
+    padding-left: 50px;
+    padding-right: 350px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+.header img {
+    height: 70px;
+    position: inherit;
+    left: 50px;
+
+}
+
+
+
+.home {
+
+    color: white;
+    position: inherit;
+    left: 150px;
+}
+
+.serviços {
+
+    color: white;
+    position: inherit;
+    left: 250px;
+}
+
+.fale_conosco {
+
+    color: white;
+    position: inherit;
+    left: 475px;
+}
+
+.header a:hover {
+    color: #c51111;
+    font-size: 32px;
+    transition: 0.5s ease-in-out;
+
+}
+
+.formulario_cliente {
+    background-color: white;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 30%;
+    left: -300px;
+    padding: 20px;
+    border-radius: 5px;
+    transform: translate(block);
+    z-index: 10;
+    gap: 15px;
+    transition: left 1s ease-in-out;
+}
+
+input {
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solide gray;
+    padding-left: 5px;
+    outline-color: #18d80f;
+
+}
+
+textarea {
+    height: 100px;
+    width: 270px;
+    border-radius: 5px;
+    border: 1px solide gray;
+    padding-left: 5px;
+    outline-color: #18d80f;
+}
+
+.bot_formulario {
+    background-color: rgb(37, 90, 236);
+    height: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    z-index: 10;
+}
+
+.fundo_modal {
+    top: 0px;
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(15, 14, 14, 0.781);
+    z-index: 9;
+    visibility: hidden;
+    transition: 1s;
+}
+
+
+
+@media(max-width: 1450px) {
+    .header {
+        font-size: 25px;
+        top: -5px;
+        width: 100%;
+    }
+
+    .header img {
+        width: 8%;
+        height: auto;
+        left: 20%;
+    }
+
+    .home {
+        left: 30%;
+    }
+
+    .serviços {
+        left: 40%;
+    }
+
+    .fale_conosco {
+        left: 60%;
+    }
+
+    .info_contato {
+        margin-left: 1%;
+        font-size: 25px;
+        width: 40%;
+        letter-spacing: 4px;
+        line-height: 1;
+
+
+    }
+
+    .bot_contato {
+        width: 170px;
+        font-size: 15px;
+        margin-top: 15px;
+        height: 5vh;
+    }
+
+    .img_fundo {
+        width: 120%;
+        height: auto;
+
+    }
+
+    .marlui_img {
+        height: 50vh;
+        width: auto;
+    }
+
+    .header a:hover {
+        font-size: 28px;
+    }
+
+    .link_whats {
+        width: 80px;
+        height: auto;
+        top: 85%;
+    }
+
+}
+
+
+@media(max-width: 1150px) {
+    .header {
+        font-size: 25px;
+        top: -20px;
+        width: 100%;
+    }
+
+    .header img {
+        width: 8%vh;
+        height: auto;
+        left: 20%;
+    }
+
+    .home {
+        left: 30%;
+    }
+
+    .serviços {
+        left: 40%;
+    }
+
+    .fale_conosco {
+        left: 60%;
+    }
+
+    .info_contato {
+        margin-left: 1%;
+        font-size: 20px;
+        width: 40%;
+        letter-spacing: 4px;
+        line-height: 1;
+
+
+
+    }
+
+    .bot_contato {
+        width: 170px;
+        font-size: 15px;
+        margin-top: 15px;
+        height: 6vh;
+    }
+
+    .img_fundo {
+        width: 45vh;
+        height: auto;
+
+    }
+
+    .marlui_img {
+        height: 50vh;
+        width: auto;
+    }
+
+    .header a:hover {
+        font-size: 28px;
+    }
+
+    .link_whats {
+        width: 80px;
+        height: auto;
+        top: 70%;
+        margin-right: 5%;
+    }
+
+}
+
+@media(max-width: 900px) {
+    .header {
+        font-size: 22px;
+        top: -30px;
+        width: 100%;
+    }
+
+    .header img {
+        width: 60px;
+        height: auto;
+        left: 20%;
+    }
+
+    .home {
+        left: 30%;
+    }
+
+    .serviços {
+        left: 40%;
+    }
+
+    .fale_conosco {
+        left: 60%;
+    }
+
+    .info_contato {
+        font-size: 18px;
+        width: 50%;
+        letter-spacing: 4px;
+        line-height: 1;
+        margin-top: 10%;
+
+
+    }
+
+    .bot_contato {
+        width: 150px;
+        font-size: 12px;
+        margin-top: 15px;
+        height: 5vh;
+    }
+
+    .img_fundo {
+        width: 40vh;
+        height: auto;
+
+
+    }
+
+    .marlui_img {
+        height: 40vh;
+        width: auto;
+    }
+
+    .header a:hover {
+        font-size: 28px;
+    }
+
+    .link_whats {
+        width: 80px;
+        height: auto;
+        top: 70%;
+        margin-right: 5%;
+    }
+}
+
+@media(max-width: 800px) {
+    .header {
+        font-size: 25px;
+        top: -30px;
+        width: 100%;
+    }
+
+    .header img {
+        width: 60px;
+        height: auto;
+        left: 7%;
+    }
+
+    .home {
+        left: 20%;
+    }
+
+    .serviços {
+        left: 36%;
+    }
+
+    .fale_conosco {
+        left: 66%;
+    }
+
+    .info_contato {
+
+        font-size: 25px;
+        width: 100%;
+        letter-spacing: 4px;
+        line-height: 1;
+        margin-top: 10%;
+        margin-left: 10%;
+
+
+    }
+
+    .bot_contato {
+        width: 150px;
+        font-size: 18px;
+        margin-top: 15px;
+        height: 8vh;
+    }
+
+    .img_fundo {
+        width: 60vh;
+        height: auto;
+
+
+    }
+
+    .marlui_img {
+        height: 80vh;
+        width: auto;
+        margin-left: -15%;
+        margin-bottom: -180%;
+    }
+
+    .header a:hover {
+        font-size: 28px;
+    }
+
+    .link_whats {
+        width: 80px;
+        height: auto;
+        top: 70%;
+        margin-right: 5%;
+    }
+}
+
+@media(max-width: 700px) {
+
+    .caixa_mãe {
+        padding: 5%;
+        width: 100%;
+    }
+
+
+    .header {
+        font-size: 25px;
+        top: -15px;
+        width: 100%;
+    }
+
+    .header img {
+        width: 70px;
+        height: auto;
+        left: 6%;
+    }
+
+    .home {
+        left: 20%;
+    }
+
+    .serviços {
+        left: 36%;
+    }
+
+    .fale_conosco {
+        left: 66%;
+    }
+
+    .info_contato {
+
+        font-size: 28px;
+        width: 100%;
+        letter-spacing: 4px;
+        line-height: 1;
+        margin-top: 60%;
+        margin-left: 10%;
+
+
+    }
+
+    .bot_contato {
+        width: 150px;
+        font-size: 18px;
+        margin-top: 50px;
+        height: 8vh;
+    }
+
+    .img_fundo {
+        width: 60vh;
+        height: auto;
+
+
+    }
+
+    .marlui_img {
+        height: 80vh;
+        width: auto;
+        margin-left: 5%;
+        margin-right: auto;
+        margin-bottom: -220%;
+    }
+
+    .header a:hover {
+        font-size: 28px;
+    }
+
+    .link_whats {
+        width: 80px;
+        height: auto;
+        top: 70%;
+        margin-right: 5%;
+    }
+}
+
+@media(max-width: 600px) {
+
+    .caixa_mãe {
+        padding: 5%;
+        width: 100%;
+    }
+
+    .header {
+        font-size: 25px;
+        top: -1px;
+        width: 100%;
+    }
+
+    .header img {
+        width: 60px;
+        height: auto;
+        left: 3%;
+    }
+
+    .home {
+        left: 15%;
+    }
+
+    .serviços {
+        left: 33%;
+    }
+
+    .fale_conosco {
+        left: 71%;
+    }
+
+    .info_contato {
+
+        font-size: 25px;
+        width: 100%;
+        letter-spacing: 4px;
+        line-height: 1;
+        margin-top: 60%;
+        margin-left: 10%;
+        margin-left: -200;
+
+
+    }
+
+    .bot_contato {
+        width: 150px;
+        font-size: 18px;
+        margin-top: 30px;
+        height: 8vh;
+    }
+
+    .img_fundo {
+        width: 60vh;
+        height: auto;
+        margin-left: -0%;
+
+    }
+
+    .marlui_img {
+        height: 75vh;
+        width: auto;
+        margin-left: 1%;
+        margin-right: auto;
+        margin-bottom: -210%;
+    }
+
+    .header a:hover {
+        font-size: 28px;
+    }
+
+    .link_whats {
+        width: 80px;
+        height: auto;
+        top: 70%;
+        margin-right: 5%;
+    }
+}
+
+@media(max-width: 500px) {
+
+    .caixa_mãe {
+        padding: -500%;
+        width: 100%;
+        margin: 0px;
+
+    }
+
+    .header {
+
+        top: -1px;
+        width: 100%;
+    }
+
+    .header a:hover {
+        color: #c58611;
+
+        transition: 0.5s ease-in-out;
+    }
+
+    .header a:hover {
+        color: #c5111a;
+        font-size: 1px;
+
+        transition: 1s;
+        font-size: -10px;
+    }
+
+    .header img {
+        width: 50px;
+        height: auto;
+        left: -1%;
+    }
+
+    .home {
+        left: 13%;
+    }
+
+    .serviços {
+        left: 32%;
+    }
+
+    .fale_conosco {
+        left: 62%;
+    }
+
+    .info_contato {
+
+        font-size: 25px;
+        width: 100%;
+        letter-spacing: 4px;
+        line-height: 1;
+        margin-top: 60%;
+        margin-left: 10%;
+        margin-left: -200;
+
+
+    }
+
+    .bot_contato {
+        width: 150px;
+        font-size: 18px;
+        margin-top: 20px;
+        height: 8vh;
+    }
+
+    .img_fundo {
+        width: 60vh;
+        height: auto;
+        margin-left: -5%;
+
+    }
+
+    .marlui_img {
+        height: 75vh;
+        width: auto;
+        margin-left: 10%;
+        margin-right: auto;
+        margin-bottom: -220%;
+    }
+
+    
+
+    .link_whats {
+        width: 80px;
+        height: auto;
+        top: 70%;
+        margin-right: 5%;
+    }
+}
+
+@media(max-width: 400px) {
+
+.caixa_mãe {
+    padding: -500%;
+    width: 100%;
+    margin: 0px;
+}
+
+.header a:hover{
+    color: #c51111;
+    font-size: 20px;
+    transition: 0.5s ease-in-out;
+   
+}
+
+.header  {
+   
+    font-size:18px;
+}
+
+.header img {
+    width: 50px;
+    height: auto;
+    left: -1%;
+}
+
+.home {
+    left: 13%;
+}
+
+.serviços {
+    left: 32%;
+    
+    
+}
+
+.fale_conosco {
+    left: 69%;
+  
+}
+
+.info_contato {
+
+    font-size: 25px;
+    width: 100%;
+    letter-spacing: 4px;
+    line-height: 1;
+    margin-top: 60%;
+    margin-left: 10%;
+    margin-left: -200;
+
+
+}
+
+.bot_contato {
+    width: 150px;
+    font-size: 18px;
+    margin-top: 20px;
+    height: 8vh;
+}
+
+.img_fundo {
+    width: 60vh;
+    height: auto;
+    margin-left: -5%;
+
+}
+
+.marlui_img {
+    height: 75vh;
+    width: auto;
+    margin-left: 22%;
+    margin-right: auto;
+    margin-bottom: -220%;
+}
+
+
+
+.link_whats {
+    width: 80px;
+    height: auto;
+    top: 70%;
+    margin-right: 5%;
+}
+}
